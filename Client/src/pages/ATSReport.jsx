@@ -13,7 +13,7 @@ import {
 import toast, { Toaster } from 'react-hot-toast';
 import "./ATSReport.css";
 
-const API_BASE = "http://localhost:3000";
+const API_BASE = import.meta.env.VITE_BASE_URL;
 
 const ATSReport = () => {
     const { resumeId } = useParams();
