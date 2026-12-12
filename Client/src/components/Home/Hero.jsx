@@ -42,8 +42,8 @@ const Hero = () => {
                         </Link>
                     </div>
 
-                    <button onClick={() => setMenuOpen(true)} className="md:hidden active:scale-90 transition" >
-                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="none" stroke="currentColor" strokeWidth="2" className="lucide lucide-menu" >
+                    <button onClick={() => setMenuOpen(true)} className="md:hidden active:scale-90 transition" aria-label="Open navigation menu" aria-controls="mobile-navigation">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="none" stroke="currentColor" strokeWidth="2" className="lucide lucide-menu" aria-hidden="true" >
                             <path d="M4 5h16M4 12h16M4 19h16" />
                         </svg>
                     </button>
@@ -55,8 +55,8 @@ const Hero = () => {
                     <a href="#features" className="text-white">Features</a>
                     <a href="#testimonials" className="text-white">Testimonials</a>
                     <a href="#cta" className="text-white">Contact</a>
-                    <button onClick={() => setMenuOpen(false)} className="active:ring-3 active:ring-white aspect-square size-10 p-1 items-center justify-center bg-green-600 hover:bg-green-700 transition text-white rounded-md flex" >
-                        X
+                    <button onClick={() => setMenuOpen(false)} className="active:ring-3 active:ring-white aspect-square size-10 p-1 items-center justify-center bg-green-600 hover:bg-green-700 transition text-white rounded-md flex" aria-label="Close navigation menu" >
+                        <span aria-hidden="true">X</span>
                     </button>
                 </div>
 
