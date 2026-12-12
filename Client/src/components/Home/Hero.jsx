@@ -42,7 +42,7 @@ const Hero = () => {
                         </Link>
                     </div>
 
-                    <button onClick={() => setMenuOpen(true)} className="md:hidden active:scale-90 transition" aria-label="Open navigation menu" aria-controls="mobile-navigation">
+                    <button onClick={() => setMenuOpen(true)} className="md:hidden active:scale-90 transition" aria-label="Open navigation menu" aria-expanded={menuOpen}  >
                         <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="none" stroke="currentColor" strokeWidth="2" className="lucide lucide-menu" aria-hidden="true" >
                             <path d="M4 5h16M4 12h16M4 19h16" />
                         </svg>
