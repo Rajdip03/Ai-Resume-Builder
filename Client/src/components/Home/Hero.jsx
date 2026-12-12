@@ -20,7 +20,7 @@ const Hero = () => {
                 {/* Navbar */}
                 <nav className="z-50 flex items-center justify-between w-full py-4 px-6 md:px-16 lg:px-24 xl:px-40 text-sm">
                     <a href="#">
-                        <img src="/title.svg" alt="CareerForge AI" className='h-10 w-auto' />
+                        <img src="/title.svg" alt="CareerAssistant AI" className='h-10 w-auto' />
                     </a>
 
                     <div className="hidden md:flex items-center gap-8 transition duration-500 text-slate-800">
