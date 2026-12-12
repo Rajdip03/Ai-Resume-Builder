@@ -18,7 +18,7 @@ const Features = () => {
         }
         `}</style>
 
-            <h1 className="text-3xl font-semibold text-center mx-auto">Build Your resume</h1>
+            <h2 className="text-3xl font-semibold text-center mx-auto">Build Your resume</h2>
             <p className="text-sm text-slate-500 text-center mt-2 max-w-md mx-auto">Our process helps you create a professional resume in minutes with intelligent AI-powered tools and features.</p>
             
         <div className="flex items-center justify-center flex-wrap gap-6 mt-20 px-4 md:px-0">
